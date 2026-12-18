@@ -747,6 +747,22 @@ sup.md-footnote {
   #write table:has(tr > :nth-child(7)) td { max-width: 22rem; }
 }
 
+/* Typora's resize popover uses a table inside #write. Keep its grid sized
+   to the native squares so the hover highlight lines up with each cell. */
+#write table.md-grid-board {
+  width: auto;
+  min-width: 0;
+  margin: 10px auto;
+  border-collapse: separate;
+  border-spacing: 2px;
+  font: inherit;
+}
+#write table.md-grid-board td {
+  min-width: 0;
+  padding: 0;
+  border: 0;
+}
+
 
 /* --------------------------------------------------------------------------
    10. Images and captions
